@@ -1,0 +1,1 @@
+{"dependencies":{"@capacitor/core":"^7.6.11","@capacitor/ios":"^7.6.11"},"description":"EMS Field Calc — iOS (Capacitor) port of com.mergifystudios.emsfieldcalc.","devDependencies":{"@capacitor/cli":"^7.6.11","@resvg/resvg-js":"^2.6.2"},"name":"ems-field-calc-ios","private":true,"scripts":{"open":"npx cap open ios","sync":"npx cap sync ios"},"version":"1.2.0"}
