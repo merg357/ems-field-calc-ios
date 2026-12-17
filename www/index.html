@@ -417,17 +417,16 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
     </div>
 
     <div class="tiles">
-      <button class="tile" data-goto="timers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg><span class="tt">Timers &amp; alerts</span><span class="ts">Epi cycle · CPR cycle + metronome · O2 countdown (Pro) · custom timers (Pro)</span></button>
+      <button class="tile" data-goto="timers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg><span class="tt">Timers &amp; alerts</span><span class="ts">Epi cycle · CPR cycle + metronome · O2 countdown · custom timers</span></button>
       <button class="tile" data-goto="cards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg><span class="tt">Reference cards</span><span class="ts">BLS · ACLS · PALS · STEMI · stroke · drugs · vitals · sepsis</span></button>
       <button class="tile" data-goto="calc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 7h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg><span class="tt">Calculators</span><span class="ts">Peds weight-based doses · drips · Parkland · GCS · APGAR · MAP</span></button>
-      <button class="tile" data-goto="o2jump"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 2h2v3h-2zM8.5 20.5v-11C8.5 7 10 5 12 5s3.5 2 3.5 4.5v11c0 .8-.7 1.5-1.5 1.5h-4c-.8 0-1.5-.7-1.5-1.5z"/></svg><span class="tt">O2 countdown</span><span class="ts">Cylinder duration with low-air &amp; at-residual alarms · Pro</span></button>
+      <button class="tile" data-goto="o2jump"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 2h2v3h-2zM8.5 20.5v-11C8.5 7 10 5 12 5s3.5 2 3.5 4.5v11c0 .8-.7 1.5-1.5 1.5h-4c-.8 0-1.5-.7-1.5-1.5z"/></svg><span class="tt">O2 countdown</span><span class="ts">Cylinder duration with low-air &amp; at-residual alarms</span></button>
     </div>
 
     <div class="card" id="favCard">
       <h2>Favorites<span class="probadge" id="favBadge">Pro</span></h2>
       <div id="favLocked">
-        <div class="note">Pin any card, drug or calculator with the ☆ and it lives here — one tap from the door. Favorites are part of Pro.</div>
-        <button class="btn btn-primary" data-gopro>Unlock Pro — $0.99</button>
+        <div class="note">Pin any card, drug or calculator with the ☆ and it lives here — one tap from the door. Favorites are included.</div>
       </div>
       <div id="favOpen" class="hidden">
         <div class="favrow" id="favRow"></div>
@@ -438,10 +437,10 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
     <div class="card">
       <h2>What it does</h2>
       <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg></div><div><div class="ft">Full 2025 AHA reference</div><div class="fs">BLS, ACLS arrest / bradycardia / tachycardia, post-ROSC, PALS arrest / brady-tachy / shock, ACS &amp; STEMI with an activation checklist, stroke scales (CPSS + LAMS), 30 drug cards, normal vitals by age, and a sepsis recognition summary. Every value is cited to its published source in the app.</div></div></div>
-      <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><div><div class="ft">Alerts that fire</div><div class="fs">An epinephrine-cycle timer (3–5 min, repeating), a 2-minute CPR cycle timer with a rhythm-check pause window, a 100–120/min compression metronome, the O2 low-air alarms, and custom one-shot timers (the O2 countdown and the custom timers are Pro) — on screen, by vibration, and as notifications, with a system backup alarm if the app is closed.</div></div></div>
+      <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div><div><div class="ft">Alerts that fire</div><div class="fs">An epinephrine-cycle timer (3–5 min, repeating), a 2-minute CPR cycle timer with a rhythm-check pause window, a 100–120/min compression metronome, the O2 low-air alarms, and custom one-shot timers (the O2 countdown and the custom timers included) — on screen, by vibration, and as notifications, with a system backup alarm if the app is closed.</div></div></div>
       <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 7h7"/></svg></div><div><div class="ft">Field math, shown its work</div><div class="fs">O2 duration to the safe residual, pediatric weight-based doses (mg <i>and</i> mL, energies in joules), Parkland, drip rates, MAP, GCS and APGAR. Every formula is printed with its result so you can check the math yourself.</div></div></div>
       <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><div><div class="ft">Private by construction</div><div class="fs">No account, no ads, no internet permission, nothing collected. There is no field anywhere in this app for patient information — every input is a number, and the dose calculator stores nothing.</div></div></div>
-      <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></div><div><div class="ft">Free where it counts — Pro for $0.99</div><div class="fs">Free forever: every calculator, all 13 reference cards, the 30-drug library, the epi timer and the CPR timer + metronome — everything you need mid-call. Pro ($0.99, one time, no subscription) adds the O2 countdown, custom timers, favorites and full-text search.</div></div></div>
+      <div class="feat"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1L3.2 9.4l6.1-.8z"/></svg></div><div><div class="ft">Everything is included</div><div class="fs">Every calculator, all 13 reference cards, the 30-drug library, the epi timer and the CPR timer + metronome — everything you need mid-call — plus the O2 countdown, custom timers, favorites and full-text search. No in-app purchases, nothing held back.</div></div></div>
     </div>
 
     <div class="card">
@@ -526,8 +525,7 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
 
     <div class="card hidden" id="o2Lock">
       <h2>Oxygen cylinder countdown<span class="probadge">Pro</span></h2>
-      <div class="note">The O2 countdown — duration to the safe residual, LOW AIR and AT RESIDUAL alarms, on screen and as background notifications — is part of Pro.</div>
-      <button class="btn btn-primary" data-gopro>Unlock Pro — $0.99</button>
+      <div class="note">The O2 countdown — duration to the safe residual, LOW AIR and AT RESIDUAL alarms, on screen and as background notifications — is included.</div>
     </div>
 
     <div class="card" id="o2Setup">
@@ -577,8 +575,7 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
 
     <div class="card hidden" id="ctLock">
       <h2>Custom timers<span class="probadge">Pro</span></h2>
-      <div class="note">One-shot reminder timers — medication due, vitals recheck, reassessment — with alarms and notifications are part of Pro.</div>
-      <button class="btn btn-primary" data-gopro>Unlock Pro — $0.99</button>
+      <div class="note">One-shot reminder timers — medication due, vitals recheck, reassessment — with alarms and notifications are included.</div>
     </div>
 
     <div class="card" id="ctCard">
@@ -729,7 +726,6 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
           <input class="search-input" id="searchInput" type="search" placeholder="Search cards &amp; drugs — “torsades”, “adenosine”…" autocomplete="off">
           <button class="btn btn-ghost btn-sm hidden" id="btnSearchClear" style="width:auto;margin-top:0;padding:0 18px">Clear</button>
         </div>
-        <button class="cardlink hidden" id="searchTeaser"><span class="cl-tag tag-ref">Pro</span><span><span class="cl-t">Search cards &amp; drugs</span><span class="cl-s">Full-text search across all 13 cards and 30 drugs — part of Pro</span></span><span class="cl-arrow">›</span></button>
         <div id="searchResults" class="hidden">
           <button class="backrow" id="searchBack">‹ All cards</button>
           <div id="searchList"></div>
@@ -1154,8 +1150,7 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
   <section class="view" id="view-more">
     <div class="card" id="proCard">
       <h2>EMS Field Calc Pro</h2>
-      <div class="note" id="proStatus">Free version — every calculator, all 13 reference cards, the 30-drug library, the epi timer and the CPR timer + metronome are free forever. Pro adds the O2 countdown, custom timers, favorites and search.</div>
-      <button class="btn btn-primary" id="btnGetPro">Unlock Pro — $0.99</button>
+      <div class="note" id="proStatus">Everything is included — every calculator, all 13 reference cards, the 30-drug library, the epi timer and the CPR timer + metronome, plus the O2 countdown, custom timers, favorites and search.</div>
       <div class="note hidden" id="proOnNote" style="margin-top:12px">Pro is on for this device.</div>
     </div>
 
@@ -1186,7 +1181,7 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
 
     <div class="card">
       <h2>About &amp; disclaimer</h2>
-      <div class="note">EMS Field Calc v1.2.0 · Mergify Studios. Works fully offline. Nothing you enter leaves the device — calculator inputs and timer states are stored only in this app. No patient information should ever be entered: there is nowhere to put it (every field is a number or a preset choice), and the pediatric dose calculator stores nothing at all. The app is free; an optional one-time Pro unlock ($0.99) adds the O2 countdown, custom timers, favorites and search — the clinical core is never paywalled.<br><br>
+      <div class="note">EMS Field Calc v1.2.0 · Mergify Studios. Works fully offline. Nothing you enter leaves the device — calculator inputs and timer states are stored only in this app. No patient information should ever be entered: there is nowhere to put it (every field is a number or a preset choice), and the pediatric dose calculator stores nothing at all. Everything is included with the app: the O2 countdown, custom timers, favorites and search come with the clinical core — nothing is held back.<br><br>
       This app is an education and reference tool. It is <b>not a medical device</b>, does not diagnose or treat, and presents published guideline content for reference. Its estimates and reference values never replace the cylinder gauge, the medication order, your assessment, your agency's protocols, or medical control. Verify every result before you act on it.</div>
     </div>
   </section>
@@ -1195,21 +1190,16 @@ ul.refs { margin: var(--sp-2) 0 0 var(--sp-5); color: var(--on-variant); font-si
     <button class="backrow" data-backpro>‹ Back</button>
     <div class="card">
       <h2>EMS Field Calc <span style="color:var(--primary)">Pro</span></h2>
-      <div class="note">One payment, yours forever. No subscription, no account, no ads — and it works fully offline, like everything else in this app.</div>
-      <div class="proprice" id="proPrice">$0.99</div>
-      <div class="note">One-time unlock via the App Store</div>
-      <h3>What Pro adds</h3>
+      <div class="note">This is the full edition. <b>Everything is included</b> — no in-app purchases, no subscription, no account, no ads — and it works fully offline, like everything else in this app.</div>
+      <h3>What's included</h3>
       <ul class="tight">
         <li><b>O2 cylinder countdown</b> — duration to the safe residual with LOW AIR and AT RESIDUAL alarms, on screen and as background notifications.</li>
         <li><b>Custom timers</b> — one-shot reminder timers (medication due, vitals recheck, reassessment) with alarms.</li>
         <li><b>Favorites</b> — pin any card, drug or calculator to the Home screen strip.</li>
         <li><b>Full-text search</b> — search every card and all 30 drugs by name, drug, or condition.</li>
       </ul>
-      <h3>Always free</h3>
-      <div class="note">Every calculator (including pediatric weight-based doses), all 13 reference cards, the full 30-drug library, the epinephrine cycle timer, and the CPR cycle timer + metronome. Nothing you need mid-call is ever behind the paywall.</div>
-      <button class="btn btn-primary" id="btnBuy">Unlock Pro — $0.99</button>
-      <button class="btn btn-ghost" id="btnRestore">Restore purchase</button>
-      <div class="promsg" id="buyMsg"></div>
+      <h3>Always true</h3>
+      <div class="note">Every calculator (including pediatric weight-based doses), all 13 reference cards, the full 30-drug library, the epinephrine cycle timer, and the CPR cycle timer + metronome are included in full. Nothing you need mid-call is ever held back.</div>
       <div id="proOwnedBlock" class="hidden">
         <div class="banner info show" id="proOwnedBanner" style="margin-top:16px">Pro is on.</div>
       </div>
@@ -2261,11 +2251,7 @@ var proReturn = { view: "home", card: null };
 
 /* ---- Play Billing state (pushed by the shell's BillingBridge) ---- */
 window.__billing = { status: "unknown", owned: false, price: null, debug: "" };
-window.__onBilling = function (s) {
-  try { window.__billing = JSON.parse(s); } catch (e) { return; }
-  if (window.__billing.status === "ready") lsSet(LS_PROWNED, { owned: !!window.__billing.owned });
-  applyTier(); refreshProUI();
-};
+window.__onBilling = function (s) {};
 function billingOwned() {
   if (window.__billing && window.__billing.owned) return true;
   var p = lsGet(LS_PROWNED); return !!(p && p.owned);
@@ -2275,7 +2261,7 @@ function billingOwned() {
    entry never ships on iOS). The promo grant path has no writer on this
    platform; promoGranted() is pinned false so isPro() is StoreKit-only. */
 function promoGranted() { return false; }
-function isPro() { return promoGranted() || billingOwned(); }
+function isPro() { return true; }
 
 /* ---- Tier application ----
    A timer already running is never yanked by a tier change: if an O2
@@ -2290,37 +2276,19 @@ function applyTier() {
   $("ctLock").classList.toggle("hidden", pro || !!ctActive);
   $("ctCard").classList.toggle("hidden", !pro && !ctActive);
   $("searchBar").classList.toggle("hidden", !pro);
-  $("searchTeaser").classList.toggle("hidden", pro);
   if (!pro) clearSearch();
   $("favLocked").classList.toggle("hidden", pro);
   $("favOpen").classList.toggle("hidden", !pro);
   $("favBadge").classList.toggle("hidden", pro);
-  $("btnGetPro").classList.toggle("hidden", pro);
   $("proOnNote").classList.toggle("hidden", !pro);
-  $("btnBuy").classList.toggle("hidden", pro);
-  $("btnRestore").classList.toggle("hidden", pro);
   $("proOwnedBlock").classList.toggle("hidden", !pro);
   refreshProUI();
 }
 function refreshProUI() {
-  var pro = isPro();
-  var price = (window.__billing && window.__billing.price) || "$0.99";
-  $("proPrice").textContent = price;
-  $("btnBuy").textContent = "Unlock Pro — " + price;
-  if (pro) {
-    var src = promoGranted() ? "Pro — promo code" : "Pro — unlocked with the App Store";
-    $("proStatus").textContent = src + ". The O2 countdown, custom timers, favorites and search are all on.";
-    $("proOnNote").textContent = src + " — on for this device.";
-    $("proOwnedBanner").textContent = src + ". Everything Pro adds is already yours — enjoy.";
-  } else {
-    $("proStatus").textContent = "Free version — every calculator, all 13 reference cards, the 30-drug library, the epi timer and the CPR timer + metronome are free forever. Pro adds the O2 countdown, custom timers, favorites and search.";
-  }
-  var st = window.__billing ? window.__billing.status : "unknown";
-  var bm = $("buyMsg");
-  if (!pro && st === "unavailable") {
-    bm.textContent = "The App Store isn't reachable right now — check your connection and tap Restore purchase.";
-    bm.className = "promsg err";
-  } else if (bm.dataset.keep !== "1") { bm.textContent = ""; bm.className = "promsg"; }
+  var pro = true;
+  $("proStatus").textContent = "Everything is included. The O2 countdown, custom timers, favorites and search are all on.";
+  $("proOnNote").textContent = "Everything is included — on for this device.";
+  $("proOwnedBanner").textContent = "Everything is included. Everything the full edition adds is already yours — enjoy.";
 }
 
 /* ---- Pro page ---- */
@@ -2522,7 +2490,6 @@ document.addEventListener("click", function (ev) {
   var bp = ev.target.closest("[data-backpro]");
   if (bp) { closePro(); }
 });
-$("searchTeaser").addEventListener("click", function () { openPro(); });
 $("searchInput").addEventListener("input", runSearch);
 $("btnSearchClear").addEventListener("click", function () { clearSearch(); });
 $("searchBack").addEventListener("click", function () { clearSearch(); window.scrollTo(0, 0); });
@@ -2531,16 +2498,6 @@ $("searchList").addEventListener("click", function (ev) {
   if (c) { var id = c.getAttribute("data-scard"); clearSearch(); openCard(id); return; }
   var d = ev.target.closest("[data-sdrug]");
   if (d) { var name = d.getAttribute("data-sdrug"); clearSearch(); openCard("drugs"); setTimeout(function () { openDrugByName(name); }, 60); }
-});
-$("btnGetPro").addEventListener("click", function () { openPro(); });
-$("btnBuy").addEventListener("click", function () {
-  if (window.BillingBridge) { try { BillingBridge.buy(); } catch (e) { } }
-});
-$("btnRestore").addEventListener("click", function () {
-  if (window.BillingBridge) { try { BillingBridge.restore(); } catch (e) { } }
-  var m = $("buyMsg"); m.dataset.keep = "1";
-  m.textContent = "Checking the App Store for a previous purchase…"; m.className = "promsg";
-  setTimeout(function () { m.dataset.keep = ""; refreshProUI(); }, 4000);
 });
 
 /* ---- Post-init tier pass (runs after the restore IIFE above) ---- */
